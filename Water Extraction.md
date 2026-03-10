@@ -1,5 +1,9 @@
 # Project1 Automatic Water Extraction from Landsat/Sentinel using Google Earth Engine
 
+## Codelinks
+
+https://code.earthengine.google.com/ab2b6b0a80afefb0d1fbafc077e067f7
+
 ## Introduction
 
 This project demonstrates an automatic method for extracting water bodies from satellite imagery using the Google Earth Engine (GEE) platform. The workflow uses Landsat/sentinel multispectral imagery and the Normalized Difference Water Index (NDWI) or other index to detect surface water.
